@@ -5,8 +5,12 @@
 Niezależna, multiplatformowa gra eksploracyjna w klimacie *liminal space* / *poolrooms*, tworzona w silniku **Godot** z myślą o **Windows, Linux oraz Android**. Projekt skupia się na atmosferze pustych, kafelkowych przestrzeni, mgle, świetle i wodzie, z naciskiem na płynne działanie nawet na słabszym sprzęcie i urządzeniach mobilnych.
 
 ## Wygląd Gry :3
-<img width="2280" height="1080" alt="3762" src="https://github.com/user-attachments/assets/fff9ca20-7789-4ca6-871e-3b808f521c4b" />
-<img width="2280" height="1080" alt="3761" src="https://github.com/user-attachments/assets/4335c158-4943-4e9c-9201-b34cab2ec466" />
+-Menu:
+<img width="1282" height="721" alt="Zrzut ekranu_20261211_104750" src="https://github.com/user-attachments/assets/f9ded414-81c4-42a6-9462-4ea8b64e01d7" />
+Gra:
+<img width="1284" height="718" alt="Zrzut ekranu_20261211_104823" src="https://github.com/user-attachments/assets/81152ea8-bb64-44c4-8fff-c5965566b4a5" />
+
+
 
 ## O projekcie
 
